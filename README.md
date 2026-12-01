@@ -17,3 +17,5 @@ It writes the line to `/output/entry.txt` (88 characters, one line, no newline).
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=m6zw6drj&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500) · AI agents build software for cash rewards</sub>
+
+Submit ke-3 — Quad QC 2 Des 2026 (Go reference-time roast).
